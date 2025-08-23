@@ -1,55 +1,63 @@
 # **Over The Board**
-<img width="640" height="320" alt="Sua plataforma para encontrar e se inscrever  em torneios de xadrez presenciais" src="https://github.com/user-attachments/assets/bc27cc66-8ea1-4407-b8a2-1821eeea9570" />
 
-> Sua **plataforma** para **encontrar** e se inscrever em **torneios** de **xadrez** presenciais
+<img width="640" height="320" alt="Your platform for finding and registering  for live chess tournaments" src="https://github.com/user-attachments/assets/a2fa1a66-1abd-4063-aed6-eb30452868b0" />
 
-## **Visão Geral**
+> Your **platform** for **finding** and registering for **live chess tournaments**.
 
-**O que é?**
+-----
 
-Idealmente, Over The Board é uma plataforma global e multilingue dedicada a unir o mundo do xadrez presencial. Nosso objetivo é simplificar a forma como jogadores e organizadores interagem com torneios, queremos criar um ponto de encontro digital que conecta o jogador ao torneio.
+## **Overview**
 
-**Por que Over The Board?**
+**What is it?**
 
-O termo "OTB" ([Over The Board](https://en.wiktionary.org/wiki/over-the-board)) é amplamente reconhecido na comunidade do xadrez para se referir a jogos presenciais, por isso o nome! Não existe uma maneira correta de pronunciar OTB, outros nomes foram considerados e felizmente descartados: ChessHub, ChessMeet, Chess Tournaments, LocalChess e YourChess
+Ideally, Over The Board is a global and multilingual platform dedicated to uniting the world of live chess. Our goal is to simplify how players and organizers interact with tournaments; we want to create a digital meeting point that connects the player to the tournament.
 
+**Why [Over The Board](https://en.wiktionary.org/wiki/over-the-board)?**
 
-## **Missão e Objetivos**
+The term "OTB" [Over The Board](https://en.wiktionary.org/wiki/over-the-board) is widely recognized in the chess community to refer to in-person games, hence the name! There is no single correct way to pronounce OTB. Other names were considered and happily discarded: ChessHub, ChessMeet, Chess Tournaments, LocalChess, and YourChess.
 
-  * **Para Jogadores:** Tornar a busca e a inscrição em torneios de xadrez presenciais um processo rápido e intuitivo.
-  * **Para Organizadores:** Fornecer uma ferramenta fácil para promover torneios, gerenciar inscrições e alcançar um público global de jogadores.
-  * **Para a Comunidade:** Unificar informações de diversas federações (FIDE, USCF, CBX, etc.) em um único lugar, promovendo a universalidade do xadrez.
+-----
 
+## **Mission and Objectives**
 
-### **Roadmap (Atualmente Fase 1)**
+  * **For Players:** To make the process of finding and registering for live chess tournaments quick and intuitive.
+  * **For Organizers:** To provide an easy-to-use tool to promote tournaments, manage registrations, and reach a global audience of players.
+  * **For the Community:** To unify information from various federations (FIDE, USCF, CBX, etc.) in a single place, promoting the universality of chess.
 
-  * **Fase 1: O MVP (Produto Mínimo Viável)**
-      * Desenvolvimento de uma interface simples para buscar torneios.
-      * Integração com uma única federação para obter dados.
-      * Funcionalidade básica de pesquisa e visualização.
+### **Roadmap (Currently Phase 1)**
 
-  * **Fase 2: Internacionalização**
-      * Integração com as duas principais plataformas internacionais a FIDE e ChessResults.
-      * Tradução completa do site para pelo menos 5 idiomas diferentes.
-      * Expansão para permitir a fácil integração de múltiplas federações e clubes.
+  * **Phase 1: The MVP (Minimum Viable Product)**
 
-  * **Fase 3: Crescimento**
-      * Criação de perfis de usuário e sistema de inscrição em torneios.
-      * Funcionalidades para organizadores publicarem e gerenciarem seus próprios eventos.
-      * Recursos de acompanhamento de resultados de torneios em tempo real.
+      * Development of a simple interface for searching tournaments.
+      * Integration with a single federation to retrieve data.
+      * Basic search and viewing functionality.
 
+  * **Phase 2: Internationalization**
 
-## **Identidade Visual e Conceito de Marca**
+      * Integration with the two main international platforms, FIDE and ChessResults.
+      * Full translation of the site into at least 5 different languages.
+      * Expansion to allow for easy integration of multiple federations and clubs.
 
-Nossa identidade visual foi feita por mim, [Emerson](https://github.com/Emersh0w)! Criada para refletir os valores de **Facilidade, Modernismo e Rapidez**.
+  * **Phase 3: Growth**
 
-  * **Logo:** É um [tabuleiro de xadrez](https://ibb.co/8Lpw2Kzd) minimalista, comumente sites, apps e comunidades tem como símbolo alguma peça de xadrez, como um peão ou cavalo, nosso objetivo é ser o tabuleiro que permite que essas peças joguem! É o tabuleiro que permite que Peões, Cavalos, Bispos, Torres, Reis e Damas joguem! 
-  * **Tipografia:** Utilizamos a fonte **[OSWALD](https://fonts.google.com/specimen/Oswald)** para o título e **[LATO](https://fonts.google.com/specimen/Lato)** para textos menores, garantindo um visual profissional, claro e com alta legibilidade.
-  * **Slogan:** "Your **platform** for **finding** and registering for live **chess tournaments**" (Sua **plataforma** para **encontrar** e se inscrever em **torneios** de **xadrez** presenciais)
+      * Creation of user profiles and a tournament registration system.
+      * Functionalities for organizers to publish and manage their own events.
+      * Real-time tournament results tracking features.
 
+-----
 
-## **Colaboração e Contato**
+## **Visual Identity and Brand Concept**
 
-Este projeto é **Open Source**. Se você é desenvolvedor, designer ou simplesmente um entusiasta de xadrez, sua contribuição é muito bem-vinda\!
+Our visual identity was created by me, [Emerson](https://github.com/Emersh0w)! It was designed to reflect the values of **Ease, Modernism, and Speed**.
 
-Para qualquer dúvida, sugestão ou feedback, por favor, abra uma [Issue no GitHub](https://github.com/Emersh0w/Over-The-Board/issues).
+  * **Logo:** It is a minimalist [chessboard](https://ibb.co/8Lpw2Kzd). Commonly, websites, apps, and communities use a chess piece as their symbol, like a pawn or a knight. Our goal is to be the board that allows these pieces to play\! It's the board that enables Pawns, Knights, Bishops, Rooks, Kings, and Queens to play\!
+  * **Typography:** We use the **[Oswald](https://fonts.google.com/specimen/Oswald)** font for the title and **[Lato](https://fonts.google.com/specimen/Lato)** for smaller texts, ensuring a professional, clear, and highly readable look.
+  * **Slogan:** "Your **platform** for **finding** and registering for live **chess tournaments**."
+
+-----
+
+## **Collaboration and Contact**
+
+This is an **Open Source** project. If you are a developer, designer, or simply a chess enthusiast, your contribution is very welcome!
+
+For any questions, suggestions, or feedback, please open a [GitHub Issue](https://github.com/Emersh0w/Over-The-Board/issues).
