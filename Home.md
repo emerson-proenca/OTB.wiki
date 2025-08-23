@@ -1,5 +1,5 @@
 # **Over The Board**
-<img width="640" height="320" alt="Sua plataforma para encontrar e se inscrever  em torneios de xadrez presenciais" src="https://github.com/user-attachments/assets/9d309bf3-d66b-4c35-b1f2-9fb8c2b7b59b" />
+<img width="640" height="320" alt="Sua plataforma para encontrar e se inscrever  em torneios de xadrez presenciais" src="https://github.com/user-attachments/assets/bc27cc66-8ea1-4407-b8a2-1821eeea9570" />
 
 > Sua **plataforma** para **encontrar** e se inscrever em **torneios** de **xadrez** presenciais
 
@@ -43,7 +43,7 @@ O termo "OTB" ([Over The Board](https://en.wiktionary.org/wiki/over-the-board)) 
 
 Nossa identidade visual foi feita por mim, [Emerson](https://github.com/Emersh0w)! Criada para refletir os valores de **Facilidade, Modernismo e Rapidez**.
 
-  * **Logo:** Um [tabuleiro de xadrez minimalista](https://ibb.co/8Lpw2Kzd), comumente sites, apps e comunidades tem como símbolo alguma peça de xadrez, como um peão ou cavalo, nosso objetivo é ser o tabuleiro que permite que essas peças joguem! É o tabuleiro que permite que Peões, Cavalos, Bispos, Torres, Reis e Damas joguem! 
+  * **Logo:** É um [tabuleiro de xadrez](https://ibb.co/8Lpw2Kzd) minimalista, comumente sites, apps e comunidades tem como símbolo alguma peça de xadrez, como um peão ou cavalo, nosso objetivo é ser o tabuleiro que permite que essas peças joguem! É o tabuleiro que permite que Peões, Cavalos, Bispos, Torres, Reis e Damas joguem! 
   * **Tipografia:** Utilizamos a fonte **[OSWALD](https://fonts.google.com/specimen/Oswald)** para o título e **[LATO](https://fonts.google.com/specimen/Lato)** para textos menores, garantindo um visual profissional, claro e com alta legibilidade.
   * **Slogan:** "Your **platform** for **finding** and registering for live **chess tournaments**" (Sua **plataforma** para **encontrar** e se inscrever em **torneios** de **xadrez** presenciais)
 
