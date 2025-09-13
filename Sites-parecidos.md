@@ -19,3 +19,4 @@
 * https://tornelo.com/chess
 * https://vesus.org/
 * https://www.worldchesscalendar.com/
+* https://chessment.net/
